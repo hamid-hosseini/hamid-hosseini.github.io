@@ -18,7 +18,7 @@ The hardest test of this work has been cyber network defense, where the opponent
 I defended my PhD in Electrical and Computer Engineering at Northeastern University under [Prof. Mahdi Imani](https://coe.northeastern.edu/people/imani-mahdi/) and receive the degree in December 2026. I hold an MSc in Electrical Engineering (Control) and a BSc in Electrical Engineering from Sharif University of Technology, where I worked with [Prof. Mohammad Saleh Tavazoei](https://scholar.google.com/citations?user=PtPt83cAAAAJ&hl=en). During fall 2026 I was a Research Intern at [Manus Bio](https://www.manus.bio), developing offline reinforcement learning for protein engineering: framing directed evolution as sequential decision-making over sequence space, and combining experimental measurements with protein language model (ESM-2) scores to propose experimental candidates.
 
 **I am looking for research scientist and research engineer roles starting January 2027.**
-[CV](/files/cv.pdf) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=_wekzfUAAAAJ) · [GitHub](https://github.com/hamid-hosseini) · [hamidhosseini691@gmail.com](mailto:hamidhosseini691@gmail.com)
+[CV](/files/CVHAMID.pdf) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=_wekzfUAAAAJ) · [GitHub](https://github.com/hamid-hosseini) · [hamidhosseini691@gmail.com](mailto:hamidhosseini691@gmail.com)
 
 # Awards and honors
 
