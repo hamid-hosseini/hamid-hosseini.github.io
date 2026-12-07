@@ -18,12 +18,23 @@ The hardest test of this work has been cyber network defense, where the opponent
 I defended my PhD in Electrical and Computer Engineering at Northeastern University under [Prof. Mahdi Imani](https://coe.northeastern.edu/people/imani-mahdi/) and receive the degree in December 2026. I hold an MSc in Electrical Engineering (Control) and a BSc in Electrical Engineering from Sharif University of Technology, where I worked with [Prof. Mohammad Saleh Tavazoei](https://scholar.google.com/citations?user=PtPt83cAAAAJ&hl=en). During fall 2026 I was a Research Intern at [Manus Bio](https://www.manus.bio), developing offline reinforcement learning for protein engineering: framing directed evolution as sequential decision-making over sequence space, and combining experimental measurements with protein language model (ESM-2) scores to propose experimental candidates.
 
 **I am looking for research scientist and research engineer roles starting January 2027.**
-[CV](/files/cv.pdf) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=_wekzfUAAAAJ) · [GitHub](https://github.com/hamid-hosseini) · [hosseini.ha@northeastern.edu](mailto:hosseini.ha@northeastern.edu)
+[CV](/files/cv.pdf) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=_wekzfUAAAAJ) · [GitHub](https://github.com/hamid-hosseini) · [hamidhosseini691@gmail.com](mailto:hamidhosseini691@gmail.com)
 
 # Awards and honors
 
 ★ **Finalist, Best Student Paper Award (1 of 6)**, American Control Conference (ACC), 2025.  
 **Student Organization Leader of the Year (ISAN)**, Northeastern University, 2026.
+
+# Projects
+
+<ul>
+
+<li><strong>GRPO on GSM8K at small scale</strong><br>
+<a href="https://github.com/hamid-hosseini/grpo-small-scale">Code</a>
+<details style="display:inline"><summary style="cursor:pointer; color:#0078ff; display:inline">| Summary</summary><p style="margin-top:0.5em"><em>GRPO with LoRA on Qwen2.5-0.5B and 1.5B with verifiable rewards, on one A100, with paired bootstrap intervals throughout. The main finding is a negative one about measurement: a reward-hacking detector, checked on synthetic curves and fixed before use, flagged the wrong run and missed the real effect, where the 0.5B model learned to place its answer where the extractor looks. A rule over training-reward curves cannot distinguish learning a format from gaming a format reward; held-out correctness can. Also measures a training-inference log-probability mismatch that TRL treats as exactly 1, and finds that removing the KL penalty did not reliably change accuracy but preceded mid-training collapse in both seeds.</em></p></details>
+</li>
+
+</ul>
 
 # Selected publications
 
@@ -41,14 +52,15 @@ Seyed Hamid Hosseini, Seyede Fatemeh Ghoreishi, Mohsen Imani, Mahdi Imani<br>
 <li><strong>Defending Against Hidden Objectives: Belief Filtering with Learned Opponent Models and Order-Optimal Exploitability Bounds</strong><br>
 Seyed Hamid Hosseini, Seyede Fatemeh Ghoreishi, Mohsen Imani, Mahdi Imani<br>
 <em>International Conference on Autonomous Agents and Multiagent Systems (AAMAS)</em>, 2027 (under review).<br>
-<p style="margin-top:0.5em"><em>Studies zero-sum partially observable stochastic games in which the adversary's reward is drawn per episode from a finite set of models, known to the adversary and hidden from the defender. Shows that the joint posterior over state and reward model is the defender's exact information state, and bounds the exploitability of a defense that filters with a single learned adversary model by its filter and policy errors, with a matching lower bound. The likelihood model, defender, and centralized critic are trained jointly; on a Bayesian attack graph and a pursuit-evasion game, the learned defense is the least exploitable deployable defender.</em></p>
+<a href="https://github.com/hamid-hosseini/belief-based-defense">Code</a>
+<details style="display:inline"><summary style="cursor:pointer; color:#0078ff; display:inline">| Summary</summary><p style="margin-top:0.5em"><em>Studies zero-sum partially observable stochastic games in which the adversary's reward is drawn per episode from a finite set of models, known to the adversary and hidden from the defender. Shows that the joint posterior over state and reward model is the defender's exact information state, and bounds the exploitability of a defense that filters with a single learned adversary model by its filter and policy errors, with a matching lower bound. The likelihood model, defender, and centralized critic are trained jointly; on a Bayesian attack graph and a pursuit-evasion game, the learned defense is the least exploitable deployable defender.</em></p></details>
 </li>
 
 <li><strong>Deep Reinforcement Learning for Intervention of Partially Observable Regulatory Networks</strong><br>
 Seyed Hamid Hosseini, Mahdi Imani<br>
 <em>American Control Conference</em>, 2025. ★ <strong>Best Student Paper Award Finalist</strong>.<br>
 <a href="https://ieeexplore.ieee.org/abstract/document/11107606/">Full Version</a>
-<p style="margin-top:0.5em"><em>Designs a belief-state deep Q-network for sequential intervention in partially observable Boolean regulatory networks, with a proof of convergence to the dynamic-programming optimum as observation noise vanishes.</em></p>
+<details style="display:inline"><summary style="cursor:pointer; color:#0078ff; display:inline">| Summary</summary><p style="margin-top:0.5em"><em>Designs a belief-state deep Q-network for sequential intervention in partially observable Boolean regulatory networks, with a proof of convergence to the dynamic-programming optimum as observation noise vanishes.</em></p></details>
 </li>
 
 <li><strong>Bayes-Adaptive Reinforcement Learning in Binary Factored MDPs with Unknown Structure</strong><br>
